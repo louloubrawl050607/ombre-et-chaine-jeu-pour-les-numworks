@@ -3,4 +3,6 @@ pour installer brancher votre numworks sur votre appareil et aller sur "https://
 
 amélioration des performance, de la carte et de bug.
 
+si vous souhaiter d'autre langage demandez moi.
+
 si vous rencontrer des problème veuillez me le signaler dans issues.
